@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy: #0b1f3a;
+  --color-royal: #2563eb;
+  --color-soft-blue: #eaf1ff;
+  --color-surface-muted: #f5f7fa;
+  --color-body-slate: #334155;
+  --color-success: #16a34a;
+  --color-danger: #dc2626;
+  --font-sans: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: #334155;
+  font-family: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+}
